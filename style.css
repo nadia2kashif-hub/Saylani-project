@@ -1,0 +1,125 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    padding:30px;
+}
+
+.container{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+}
+
+.form-section,
+.card-section{
+    flex:1;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.form-section h2,
+.card-section h2{
+    margin-bottom:20px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin-top:10px;
+    margin-bottom:5px;
+}
+
+input{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    background:#007bff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+.profile-card{
+    text-align:center;
+    padding:25px;
+    border:2px solid #ddd;
+    border-radius:10px;
+}
+
+.profile-card h2{
+    color:#333;
+}
+
+.profile-card h4{
+    margin:10px 0;
+    color:#666;
+}
+
+.profile-card p{
+    color:#007bff;
+    font-weight:bold;
+}
+
+/* Hidden Class */
+
+.hidden{
+    display:none;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+}
+
+/* Print Style */
+
+@media print{
+
+body *{
+    visibility:hidden;
+}
+
+.profile-card,
+.profile-card *{
+    visibility:visible;
+}
+
+.profile-card{
+    position:absolute;
+    top:20px;
+    left:20px;
+    width:90%;
+}
+
+#downloadBtn{
+    display:none;
+}
+
+}
